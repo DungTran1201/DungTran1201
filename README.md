@@ -15,28 +15,6 @@ Building intelligent systems with machine learning, data science, and modern AI 
 * 🧠 Interested in Machine Learning, Deep Learning, NLP, and Generative AI
 * 🚀 Building scalable solutions from experimentation to deployment
 
----
 
-## Tech Stack
-
-**Languages**
-
-```text
-Python • SQL • TypeScript
-```
-
-**AI & Data**
-
-```text
-PyTorch • Scikit-learn
-Pandas • NumPy • LangChain
-```
-
-**Infrastructure**
-
-```text
-Docker 
-PostgreSQL • Redis
-```
 
 
